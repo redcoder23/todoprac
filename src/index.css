@@ -1,0 +1,24 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+.div1 {
+  height: 100vh;
+  width: 100vw;
+  box-sizing: border-box;
+  display:flex;
+  flex-direction:column;
+}
+.but {
+  width: 60px;
+  margin: auto;
+}
+
+.container{ 
+  height:50vh; 
+  width:50vh;
+  box-sizing:border-box;
+  display:flex;
+  margin:auto;
+  flex-direction:column;
+}
